@@ -1,0 +1,13 @@
+bin,Rows,Min_count,Max_count,Model_MAE,Rule_MAE,Version,Algorithm,Observation
+0,1646,1,210,1.663752582697077,1.8654802318175352,Original,Gradient boosting,route-day
+1,1641,211,375,1.2918330206915551,1.5245621698354705,Original,Gradient boosting,route-day
+2,1645,376,646,1.1136168161868572,1.3284213290986873,Original,Gradient boosting,route-day
+3,1637,647,4285,1.1071399476113162,1.3615212168488704,Original,Gradient boosting,route-day
+0,6569,20,47,2.142782837483548,2.342616861365429,Time of day,Gradient boosting,route-day-period
+1,6422,48,85,2.035048194167613,2.28162890896296,Time of day,Gradient boosting,route-day-period
+2,6527,86,155,1.7570856582191867,1.9922508515660526,Time of day,Gradient boosting,route-day-period
+3,6459,156,1548,1.569415436688066,1.7858043063598037,Time of day,Gradient boosting,route-day-period
+0,6569,20,47,2.1439319004197595,2.342616861365429,Time of day + demographics (2015–2017 survey),Gradient boosting,route-day-period
+1,6422,48,85,2.031908468007393,2.28162890896296,Time of day + demographics (2015–2017 survey),Gradient boosting,route-day-period
+2,6527,86,155,1.75481031771827,1.9922508515660526,Time of day + demographics (2015–2017 survey),Gradient boosting,route-day-period
+3,6459,156,1548,1.568208317676573,1.7858043063598037,Time of day + demographics (2015–2017 survey),Gradient boosting,route-day-period

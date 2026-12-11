@@ -1,0 +1,66 @@
+Feature,MAE increase,Shuffle SD,Version,Algorithm,Importance_rows,Shuffles
+lag7,0.6916272804009392,0.026324955114847958,Original,Gradient boosting,1000,10
+lag28,0.15784219427528548,0.014389421170320485,Original,Gradient boosting,1000,10
+lag_sameweekday,0.013309346615930574,0.002839028253629481,Original,Gradient boosting,1000,10
+log_nlag,0.004179668415289717,0.008873772925688486,Original,Gradient boosting,1000,10
+delay_2020,0.00045206013785441533,0.0010451709950632735,Original,Gradient boosting,1000,10
+log_board,0.024393609131739758,0.0034317694231719097,Original,Gradient boosting,1000,10
+sched_trip_min,0.0019993884175794952,0.0026840969196143152,Original,Gradient boosting,1000,10
+is_target,-0.0010421747648374335,0.0009649594477160385,Original,Gradient boosting,1000,10
+holiday,0.13164719515014742,0.012890474787046175,Original,Gradient boosting,1000,10
+near_holiday,0.061715292910935915,0.009334479875126495,Original,Gradient boosting,1000,10
+school_vacation,0.0,0.0,Original,Gradient boosting,1000,10
+school_out,0.0,0.0,Original,Gradient boosting,1000,10
+dow0,0.07390207053030755,0.009316318637204621,Original,Gradient boosting,1000,10
+dow1,0.0027370088829361317,0.0009486233461427477,Original,Gradient boosting,1000,10
+dow2,-0.00449137804021138,0.0016879087357782481,Original,Gradient boosting,1000,10
+dow3,-0.0017318980951064543,0.0020260440077918855,Original,Gradient boosting,1000,10
+dow4,0.01753188823171037,0.0031260687390910744,Original,Gradient boosting,1000,10
+lag7,0.8389925200308571,0.03390838583585485,Time of day,Gradient boosting,1000,10
+lag28,0.2691961775320846,0.017661024967788888,Time of day,Gradient boosting,1000,10
+lag_sameweekday,0.017438226547798676,0.0034161339118336342,Time of day,Gradient boosting,1000,10
+log_nlag,-0.003973420946421146,0.0032528532062221,Time of day,Gradient boosting,1000,10
+delay_2020,-0.00027755275939509436,0.0005695369937968557,Time of day,Gradient boosting,1000,10
+log_board,0.0004933788974761155,0.0006039912256588731,Time of day,Gradient boosting,1000,10
+sched_trip_min,0.00011767356324614564,0.000549196387932991,Time of day,Gradient boosting,1000,10
+is_target,0.00024135583532318704,0.0008403547667330328,Time of day,Gradient boosting,1000,10
+holiday,0.10090922479943998,0.014632271877725185,Time of day,Gradient boosting,1000,10
+near_holiday,0.049331743476316435,0.011636856906650136,Time of day,Gradient boosting,1000,10
+school_vacation,0.0,0.0,Time of day,Gradient boosting,1000,10
+school_out,0.0,0.0,Time of day,Gradient boosting,1000,10
+dow0,0.036750976683419534,0.01187013780722425,Time of day,Gradient boosting,1000,10
+dow1,0.0010194073156692073,0.0015727179606621537,Time of day,Gradient boosting,1000,10
+dow2,-0.002794522076215733,0.0009942143785012605,Time of day,Gradient boosting,1000,10
+dow3,-0.0005679598603708591,0.0034221724117960805,Time of day,Gradient boosting,1000,10
+dow4,0.010605470012508689,0.0043739140312347375,Time of day,Gradient boosting,1000,10
+route_lag7,0.003612895575927455,0.002677142377255638,Time of day,Gradient boosting,1000,10
+p_early,0.002505827206900668,0.00423313790236057,Time of day,Gradient boosting,1000,10
+p_am_peak,0.003353165615210685,0.0008273338753457803,Time of day,Gradient boosting,1000,10
+p_midday,-0.0002737675471309542,0.00048432072058531174,Time of day,Gradient boosting,1000,10
+p_pm_peak,0.008618945606223626,0.0031290338964341975,Time of day,Gradient boosting,1000,10
+p_evening,-0.00020526226290895622,0.00126618497435896,Time of day,Gradient boosting,1000,10
+lag7,0.8337887784327573,0.03398405282660706,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+lag28,0.2666428022458656,0.017565498189975187,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+lag_sameweekday,0.019215663455088496,0.00286614718573425,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+log_nlag,-0.0037317682218842574,0.003371980047672547,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+delay_2020,-0.0003460069823587597,0.0006675738282503842,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+log_board,0.0005697587387563762,0.0007034320563967436,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+sched_trip_min,-0.00010412377363002711,0.0006308341934721443,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+is_target,0.0011123218985302774,0.0009287306448147081,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+holiday,0.10010916842516963,0.014770480895485924,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+near_holiday,0.053087630676936226,0.011843432487543468,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+school_vacation,0.0,0.0,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+school_out,0.0,0.0,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+dow0,0.03835068090256251,0.011863656884576666,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+dow1,0.0008134015666539707,0.0016856307046802218,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+dow2,-0.002063841948215561,0.000897581718246507,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+dow3,-0.0007742882062167888,0.0034918294213291583,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+dow4,0.011423042400217387,0.004426586743049527,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+route_lag7,0.0034340869222085012,0.002460557006117252,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+p_early,0.002768225100826527,0.004490191418472604,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+p_am_peak,0.0032508881071713347,0.0008501475734413573,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+p_midday,-0.0003529343247953287,0.0005595428719354668,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+p_pm_peak,0.008790650600260675,0.0031698079098882764,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+p_evening,-0.0004682672971455082,0.0008733371501829856,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+minority_pct,0.0,0.0,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10
+low_income_pct,0.0,0.0,Time of day + demographics (2015–2017 survey),Gradient boosting,1000,10

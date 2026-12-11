@@ -1,0 +1,43 @@
+PYTHON ?= python3.12
+VENV ?= .venv
+VENV_PYTHON := $(VENV)/bin/python
+KERNEL := cs506-final-project
+MODEL_NOTEBOOK ?= mbta_bus_delay_modeling_.ipynb
+ANALYSIS_NOTEBOOK ?= boston_bus_equity_check-in.ipynb
+
+.DEFAULT_GOAL := help
+.PHONY: help setup test build analysis
+
+help:
+	@echo "make setup    Create the Python 3.12 environment and install dependencies"
+	@echo "make test     Check processed inputs and feature logic without model training"
+	@echo "make build    Execute the existing modeling notebook in place"
+	@echo "make analysis Execute the upstream analysis; may download over 1 GB"
+
+setup: $(VENV)/.ready
+
+$(VENV)/.ready: requirements.txt Makefile
+	"$(PYTHON)" -c "import sys; assert sys.version_info[:2] == (3, 12), 'Use Python 3.12 (set PYTHON to its executable if needed).'"
+	"$(PYTHON)" -m venv "$(VENV)"
+	"$(VENV_PYTHON)" -m pip install --disable-pip-version-check -r requirements.txt
+	"$(VENV_PYTHON)" -m ipykernel install --sys-prefix --name "$(KERNEL)" --display-name "CS506 (Python 3.12)"
+	"$(VENV_PYTHON)" -c "from pathlib import Path; Path('$(VENV)/.ready').touch()"
+
+test: setup
+	"$(VENV_PYTHON)" -m unittest discover -s tests -v
+
+# The explicit kernel ignores stale notebook metadata. The working directory
+# remains the repository root so all existing relative input/output paths work.
+# Write back only after successful execution; notebook source cells are unchanged.
+define RUN_NOTEBOOK
+"$(VENV_PYTHON)" -c "from pathlib import Path; import nbformat; from nbclient import NotebookClient; \
+path = Path('$(1)').resolve(); notebook = nbformat.read(path, as_version=4); \
+NotebookClient(notebook, kernel_name='$(KERNEL)', timeout=-1, allow_errors=False, resources={'metadata': {'path': str(Path.cwd())}}).execute(); \
+nbformat.write(notebook, path); print('Executed:', path)"
+endef
+
+build: setup
+	$(call RUN_NOTEBOOK,$(MODEL_NOTEBOOK))
+
+analysis: setup
+	$(call RUN_NOTEBOOK,$(ANALYSIS_NOTEBOOK))

@@ -1,7 +1,7 @@
 Model,MAE,RMSE,R2
-Gradient boosting,1.8768,2.9248,0.5284
+Gradient boosting,1.8767,2.9246,0.5285
 KNN (k=25),1.8902,2.9465,0.5214
-Random forest,1.9035,2.9671,0.5146
+Random forest,1.9037,2.9684,0.5142
 Decision tree,1.9727,3.0854,0.4752
 Ridge regression,1.9765,3.0829,0.476
 Last 7 days rule (same period),2.1011,3.308,0.3967
